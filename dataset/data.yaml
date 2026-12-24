@@ -1,0 +1,6 @@
+path: /workspace/university_assignments/nir/dataset
+train: train/images
+val: valid/images
+
+names:
+  0: pill

@@ -1,0 +1,8 @@
+{
+  "best": "yolov5su",
+  "by_family": {
+    "YOLO": "yolov5su",
+    "SSD": "ssd300_vgg16",
+    "Faster R-CNN": "fasterrcnn_mobilenet320"
+  }
+}

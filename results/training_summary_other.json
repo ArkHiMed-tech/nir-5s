@@ -1,0 +1,53 @@
+{
+  "ssdlite320": {
+    "epochs": 15,
+    "imgsz": 320,
+    "train_seconds": 177.6,
+    "precision": 0.975,
+    "recall": 0.7819548872180451,
+    "map50": 0.9583030653322018,
+    "map50_95": 0.6724554044003503,
+    "params": 2206520,
+    "family": "SSD",
+    "speed_ms": {
+      "preprocess": 0.0,
+      "inference": 57.832987412162446,
+      "loss": 0.0,
+      "postprocess": 0.0
+    }
+  },
+  "fasterrcnn_mobilenet320": {
+    "epochs": 15,
+    "imgsz": 320,
+    "train_seconds": 484.3,
+    "precision": 0.9704433497536946,
+    "recall": 0.9874686716791979,
+    "map50": 0.9771361892853693,
+    "map50_95": 0.7382070461534754,
+    "params": 18930229,
+    "family": "Faster R-CNN",
+    "speed_ms": {
+      "preprocess": 0.0,
+      "inference": 101.8639440121858,
+      "loss": 0.0,
+      "postprocess": 0.0
+    }
+  },
+  "ssd300_vgg16": {
+    "epochs": 15,
+    "imgsz": 300,
+    "train_seconds": 862.3,
+    "precision": 0.9844961240310077,
+    "recall": 0.9548872180451128,
+    "map50": 0.984783290194743,
+    "map50_95": 0.7511518210009698,
+    "params": 23745908,
+    "family": "SSD",
+    "speed_ms": {
+      "preprocess": 0.0,
+      "inference": 216.6947074558424,
+      "loss": 0.0,
+      "postprocess": 0.0
+    }
+  }
+}

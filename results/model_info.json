@@ -1,0 +1,22 @@
+{
+  "yolov5su": {
+    "layers": 262,
+    "params": 9153152,
+    "gflops_640": 24.2
+  },
+  "yolov8n": {
+    "layers": 225,
+    "params": 3157200,
+    "gflops_640": 8.9
+  },
+  "yolov8s": {
+    "layers": 225,
+    "params": 11166560,
+    "gflops_640": 28.8
+  },
+  "yolo11n": {
+    "layers": 319,
+    "params": 2624080,
+    "gflops_640": 6.6
+  }
+}

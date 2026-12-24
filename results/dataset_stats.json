@@ -1,0 +1,25 @@
+{
+  "train": {
+    "images": 92,
+    "objects": 1623,
+    "objects_per_image_mean": 17.64,
+    "objects_per_image_min": 14,
+    "objects_per_image_max": 21
+  },
+  "valid": {
+    "images": 23,
+    "objects": 399,
+    "objects_per_image_mean": 17.35,
+    "objects_per_image_min": 15,
+    "objects_per_image_max": 20
+  },
+  "box_area_rel": {
+    "mean": 0.0131,
+    "median": 0.0139,
+    "min": 0.00103,
+    "max": 0.0207
+  },
+  "image_sizes": [
+    "1920x1080"
+  ]
+}

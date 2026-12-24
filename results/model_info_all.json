@@ -1,0 +1,44 @@
+{
+  "yolov5su": {
+    "layers": 262,
+    "params": 9153152,
+    "gflops_640": 24.2,
+    "family": "YOLO"
+  },
+  "yolov8n": {
+    "layers": 225,
+    "params": 3157200,
+    "gflops_640": 8.9,
+    "family": "YOLO"
+  },
+  "yolov8s": {
+    "layers": 225,
+    "params": 11166560,
+    "gflops_640": 28.8,
+    "family": "YOLO"
+  },
+  "yolo11n": {
+    "layers": 319,
+    "params": 2624080,
+    "gflops_640": 6.6,
+    "family": "YOLO"
+  },
+  "ssdlite320": {
+    "layers": null,
+    "params": 2206520,
+    "gflops_640": null,
+    "family": "SSD"
+  },
+  "fasterrcnn_mobilenet320": {
+    "layers": null,
+    "params": 18930229,
+    "gflops_640": null,
+    "family": "Faster R-CNN"
+  },
+  "ssd300_vgg16": {
+    "layers": null,
+    "params": 23745908,
+    "gflops_640": null,
+    "family": "SSD"
+  }
+}

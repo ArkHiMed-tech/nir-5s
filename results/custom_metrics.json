@@ -1,0 +1,79 @@
+{
+  "yolov5su": {
+    "tp": 396,
+    "fp": 26,
+    "fn": 3,
+    "precision": 0.9384,
+    "recall": 0.9925,
+    "f1": 0.9647,
+    "conf": 0.25,
+    "gt": 399,
+    "ap50_custom": 0.9887
+  },
+  "yolov8n": {
+    "tp": 383,
+    "fp": 7,
+    "fn": 16,
+    "precision": 0.9821,
+    "recall": 0.9599,
+    "f1": 0.9708,
+    "conf": 0.25,
+    "gt": 399,
+    "ap50_custom": 0.9859
+  },
+  "yolov8s": {
+    "tp": 396,
+    "fp": 27,
+    "fn": 3,
+    "precision": 0.9362,
+    "recall": 0.9925,
+    "f1": 0.9635,
+    "conf": 0.25,
+    "gt": 399,
+    "ap50_custom": 0.9889
+  },
+  "yolo11n": {
+    "tp": 226,
+    "fp": 0,
+    "fn": 173,
+    "precision": 1.0,
+    "recall": 0.5664,
+    "f1": 0.7232,
+    "conf": 0.25,
+    "gt": 399,
+    "ap50_custom": 0.9866
+  },
+  "ssdlite320": {
+    "tp": 312,
+    "fp": 8,
+    "fn": 87,
+    "precision": 0.975,
+    "recall": 0.782,
+    "f1": 0.8679,
+    "conf": 0.25,
+    "gt": 399,
+    "ap50_custom": 0.9583
+  },
+  "ssd300_vgg16": {
+    "tp": 381,
+    "fp": 6,
+    "fn": 18,
+    "precision": 0.9845,
+    "recall": 0.9549,
+    "f1": 0.9695,
+    "conf": 0.25,
+    "gt": 399,
+    "ap50_custom": 0.9848
+  },
+  "fasterrcnn_mobilenet320": {
+    "tp": 394,
+    "fp": 12,
+    "fn": 5,
+    "precision": 0.9704,
+    "recall": 0.9875,
+    "f1": 0.9789,
+    "conf": 0.25,
+    "gt": 399,
+    "ap50_custom": 0.9771
+  }
+}
